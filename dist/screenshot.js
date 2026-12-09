@@ -3520,7 +3520,7 @@ var package_default = {
   },
   dependencies: {
     commander: "^14.0.0",
-    puppeteer: "^24.14.0",
+    puppeteer: "^26.0.0",
     sharp: "^0.35.5"
   },
   devDependencies: {
