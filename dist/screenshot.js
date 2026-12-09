@@ -3516,7 +3516,7 @@ var package_default = {
     access: "public"
   },
   engines: {
-    node: ">=20"
+    node: ">=26"
   },
   dependencies: {
     commander: "^14.0.0",
@@ -3525,7 +3525,7 @@ var package_default = {
   },
   devDependencies: {
     "@biomejs/biome": "^2.1.2",
-    "@types/node": "^22.16.5",
+    "@types/node": "^26.6.11",
     esbuild: "^0.25.8",
     tsx: "^4.20.3",
     typescript: "^5.8.3"
